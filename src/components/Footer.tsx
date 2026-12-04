@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Mail, MapPin, Send } from "lucide-react";
 import Logo from "./Logo";
+import Trustseal from "./Trustseal";
 
 const SocialIcon = ({ name }: { name: string }) => {
   const paths: Record<string, string> = {
@@ -173,6 +174,29 @@ export default function Footer() {
           </a>
         </div>
       </div>
-    </footer>
+{/* eRasaneh Trustseal */}
+<div className="mt-10 pt-8 border-t border-white/10">
+  <div className="flex flex-col items-center gap-3">
+
+    <p className="text-sm text-white/70">
+      مجوز پایگاه خبری چینش
+    </p>
+
+    <div className="bg-white rounded-xl p-3 min-w-[150px] min-h-[100px] flex items-center justify-center">
+      <Trustseal />
+    </div>
+
+    <a
+      href="https://e-rasaneh.ir/Certificate/101131"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-xs text-white/60 hover:text-orange-400 transition-colors"
+    >
+      مشاهده گواهی مجوز پایگاه خبری
+    </a>
+
+  </div>
+</div>
+     </footer>
   );
 }
