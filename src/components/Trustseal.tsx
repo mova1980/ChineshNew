@@ -12,36 +12,28 @@ declare global {
 
 export default function Trustseal() {
   useEffect(() => {
-    if (typeof window.eRasaneh_Trustseal !== "function") {
+    if (typeof window.eRasaneh_Trustseal === "function") {
+      window.eRasaneh_Trustseal(101131, true);
+    } else {
       console.error("eRasaneh Trustseal script is not loaded.");
-      return;
     }
-
-    window.eRasaneh_Trustseal(101131, true);
   }, []);
 
-  const openCertificate = () => {
-    window.open(
-      "https://e-rasaneh.ir/Certificate/101131",
-      "_blank",
-      "noopener,noreferrer"
-    );
-  };
-
   return (
-    <div
-      id="div_eRasanehTrustseal_101131"
-      className="flex items-center justify-center min-h-[90px] cursor-pointer"
-      role="link"
-      tabIndex={0}
-      aria-label="مشاهده مجوز رسمی اعتماد رسانه چینش"
-      onClick={openCertificate}
-      onKeyDown={(event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          openCertificate();
-        }
-      }}
-    />
+    <div className="relative flex items-center justify-center min-h-[90px]">
+      <div
+        id="div_eRasanehTrustseal_101131"
+        className="flex items-center justify-center pointer-events-none"
+      />
+
+      <a
+        href="https://e-rasaneh.ir/Certificate/101131"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="مشاهده مجوز رسمی چینش"
+        title="مشاهده مجوز رسمی چینش"
+        className="absolute inset-0 z-50 cursor-pointer"
+      />
+    </div>
   );
 }
