@@ -20,10 +20,28 @@ export default function Trustseal() {
     window.eRasaneh_Trustseal(101131, true);
   }, []);
 
+  const openCertificate = () => {
+    window.open(
+      "https://e-rasaneh.ir/Certificate/101131",
+      "_blank",
+      "noopener,noreferrer"
+    );
+  };
+
   return (
     <div
       id="div_eRasanehTrustseal_101131"
-      className="flex items-center justify-center min-h-[90px]"
+      className="flex items-center justify-center min-h-[90px] cursor-pointer"
+      role="link"
+      tabIndex={0}
+      aria-label="مشاهده مجوز رسمی اعتماد رسانه چینش"
+      onClick={openCertificate}
+      onKeyDown={(event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openCertificate();
+        }
+      }}
     />
   );
 }
