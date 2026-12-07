@@ -190,9 +190,9 @@ export default function Hero() {
               className="grid grid-cols-3 gap-4 md:gap-6 pt-6 border-t border-white/10"
             >
               {[
-                { n: "+۳۲۰", l: t.hero.stat1, en: "+320" },
-                { n: "+۴۵", l: t.hero.stat2, en: "+45" },
-                { n: "۱.۲M", l: t.hero.stat3, en: "1.2M" },
+                { n: "+65", l: t.hero.stat1, en: "+320" },
+                { n: "+15", l: t.hero.stat2, en: "+45" },
+                { n: "+100 هزار", l: t.hero.stat3, en: "1.2M" },
               ].map((s, i) => (
                 <div key={i} className="text-center md:text-start">
                   <div className="text-2xl md:text-3xl font-black gradient-text">
