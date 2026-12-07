@@ -47,7 +47,7 @@ export default function Header() {
 
           {/* ── LOGO + SITE NAME ── */}
           <a href="#home" className="flex-shrink-0">
-            <Logo size="md" showText={true} />
+            <Logo size="md" showText={false} />
           </a>
 
           {/* ── Desktop NAV ── */}
