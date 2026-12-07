@@ -11,7 +11,7 @@ export default function Logo({ size = "md", showText = false, className = "" }: 
     xs: 36,
     sm: 48,
     md: 64,
-    lg: 100,
+    lg: 130,
   }[size];
 
   return (
