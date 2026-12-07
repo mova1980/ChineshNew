@@ -8,9 +8,9 @@ interface LogoProps {
 
 export default function Logo({ size = "md", showText = false, className = "" }: LogoProps) {
   const dim = {
-    xs: 46,
-    sm: 58,
-    md: 74,
+    xs: 146,
+    sm: 158,
+    md: 174,
     lg: 1000,
   }[size];
 
