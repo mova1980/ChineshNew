@@ -86,15 +86,9 @@ export default function Footer() {
         <div className={`grid md:grid-cols-12 gap-10 mb-12 ${dir === "rtl" ? "md:[direction:rtl]" : ""}`}>
           {/* Brand */}
           <div className={`md:col-span-4 ${dir === "rtl" ? "text-right" : "text-left"}`}>
-            <div className="flex items-center gap-4 mb-4">
-              <Logo size="sm" />
-              <div className="hidden sm:block">
-                <div className="font-nastaliq text-2xl text-white">
-                  {lang === "fa" ? "چینش" : "Chinesh"}
-                </div>
-                <div className="text-xs text-orange-300">{t.tagline}</div>
-              </div>
-            </div>
+          <div className={`flex items-center gap-4 mb-4 ${dir === "rtl" ? "flex-row-reverse" : ""}`}>
+  <Logo size="md" />
+</div>
             <p className="text-white/65 text-sm leading-relaxed mb-5">
               {t.footer.aboutText}
             </p>
